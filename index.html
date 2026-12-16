@@ -1,137 +1,437 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Ali Polatli - Resume</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Ali Polatlı - Backend Developer | C#, .NET, Microservices, Distributed Systems and AI">
+
+    <title>Ali Polatlı - Backend Developer</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            background: #f2f2f2;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            line-height: 1.2;
+            color: #111111;
+        }
+
+        .resume {
+            width: 210mm;
+            min-height: 297mm;
+            max-width: 100%;
+            margin: 24px auto;
+            padding: 13mm 10mm;
+            background: #ffffff;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            margin: 0 7mm 14px;
+        }
+
+        h1 {
+            font-size: 32px;
+            line-height: 1.1;
+            color: #182e40;
+            margin: 0 0 4px;
+            font-weight: 700;
+        }
+
+        .job-title {
+            font-size: 17px;
+            font-weight: bold;
+            color: #182e40;
+            margin: 0 0 5px;
+        }
+
+        .contact {
+            font-size: 13px;
+            line-height: 1.4;
+            color: #333333;
+            margin: 4px 0;
+        }
+
+        .profile-photo {
+            width: 110px;
+            height: 115px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            margin-top: 11px;
+        }
+
+        h2 {
+            font-size: 16px;
+            line-height: 1.2;
+            color: #182e40;
+            margin: 0 0 6px;
+            padding-bottom: 3px;
+            border-bottom: 1px solid #bfc3c6;
+            font-weight: 700;
+        }
+
+        h3 {
+            font-size: 14px;
+            line-height: 1.2;
+            margin: 0 0 2px;
+            font-weight: 700;
+        }
+
+        p {
+            margin: 0 0 4px;
+            text-align: justify;
+        }
+
+        .date {
+            font-size: 13px;
+            color: #444444;
+            margin: 0 0 4px;
+            text-align: left;
+        }
+
+        .experience {
+            margin-bottom: 7px;
+        }
+
+        ul {
+            padding-left: 15px;
+            margin: 0;
+        }
+
+        li {
+            margin: 0 0 1px;
+            padding: 0;
+            text-align: justify;
+        }
+
+        .skills p {
+            margin-bottom: 4px;
+        }
+
+        .availability {
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        header p {
+            text-align: left;
+        }
+
+        @media screen and (max-width: 794px) {
+            .resume {
+                width: 100%;
+                min-height: 100vh;
+                margin: 0;
+                padding: 30px 24px;
+                box-shadow: none;
+            }
+
+            header {
+                margin: 0 0 20px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            body {
+                font-size: 13px;
+                line-height: 1.4;
+            }
+
+            .resume {
+                padding: 24px 18px;
+            }
+
+            header {
+                align-items: flex-start;
+                gap: 12px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            .job-title {
+                font-size: 15px;
+            }
+
+            .contact {
+                font-size: 11px;
+                overflow-wrap: anywhere;
+            }
+
+            .profile-photo {
+                width: 78px;
+                height: 82px;
+            }
+
+            p, li {
+                text-align: left;
+            }
+
+            section {
+                margin-top: 16px;
+            }
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        @media print {
+            html, body {
+                background: #ffffff;
+            }
+
+            .resume {
+                width: 210mm;
+                min-height: 297mm;
+                max-width: none;
+                margin: 0;
+                padding: 13mm 10mm;
+                box-shadow: none;
+            }
+
+            h2, h3 {
+                break-after: avoid;
+            }
+
+            li {
+                break-inside: avoid;
+            }
+
+            a {
+                text-decoration: none;
+            }
+
+            * {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
 </head>
-<body style="font-family: monospace; line-height: 1.5; max-width: 850px; margin: 40px auto;">
 
-<h2>Ali Polatlı</h2>
-<p>
-    <a href="mailto:ali.polatli@outlook.com">Email</a> |
-    <a href="https://github.com/alipolatli">GitHub</a> |
-    <a href="https://linkedin.com/in/alipolatli">LinkedIn</a>
-</p>
+<body>
 
-<pre>
-Software Developer with 5+ years of experience building backend systems for SaaS, 
-multi-tenant e-commerce and production traceability platforms. Focused on reliable 
-APIs, background processing and high-volume data workflows with clean architecture 
-practices. Comfortable owning services end-to-end from design and implementation 
-to CI/CD, observability and cloud deployments. Clear, structured and well-planned 
-working style.
-</pre>
+<main class="resume">
 
-<h3>TECHNICAL SKILLS</h3>
+    <header>
+        <div>
+            <h1>Ali Polatlı</h1>
 
-<h4>Backend & Databases</h4>
-<pre>
-C#, .NET (Framework 4.7 → .NET 10), ASP.NET Core, EF Core, PostgreSQL, 
-Microsoft SQL Server, Elasticsearch, Redis, MongoDB
-</pre>
+            <p class="job-title">Backend Developer</p>
 
-<h4>Messaging & Event Streaming</h4>
-<pre>
-Apache Kafka, RabbitMQ, Debezium, gRPC
-</pre>
+            <p class="contact">
+                Türkiye |
+                <a href="tel:+905372285960">+90 537 228 59 60</a> |
+                <a href="mailto:ali.polatli@outlook.com">ali.polatli@outlook.com</a>
+            </p>
 
-<h4>Architecture & Patterns</h4>
-<pre>
-Microservices, Modular Monolith, Clean Architecture, Vertical Slice, CQRS, 
-DDD, Event-Driven Systems, Multithreading, Outbox Pattern, Saga 
-(Choreography & Orchestration)
-</pre>
+            <p class="contact">
+                <a href="https://github.com/alipolatli">github.com/alipolatli</a>
+                |
+                <a href="https://linkedin.com/in/alipolatli">linkedin.com/in/alipolatli</a>
+            </p>
+        </div>
 
-<h4>Cloud, DevOps & Platform</h4>
-<pre>
-Git, GitHub Actions, Docker, Nginx, GitLab CI/CD, 
-AWS (API Gateway, S3, IAM, Lambda, EC2), SonarQube, HashiCorp Vault, 
-MinIO, OpenTelemetry, Graylog, Linux (basic administration)
-</pre>
+        <img
+            src="profile.webp"
+            alt="Ali Polatlı"
+            class="profile-photo"
+            width="110"
+            height="115"
+        >
+    </header>
 
-<h4>APIs & Protocols</h4>
-<pre>
-REST, GraphQL (working familiarity), SOAP (working familiarity), 
-SignalR (working familiarity), JSON, XML, YAML, Protobuf
-</pre>
+    <section>
+        <h2>Summary</h2>
 
-<h4>Frontend</h4>
-<pre>
-JavaScript, React (component-based architecture & state management – working familiarity)
-</pre>
+        <p>
+            Backend developer with nearly 5 years of professional experience
+            building and maintaining .NET applications for SaaS e-commerce,
+            marketplaces and national-scale product traceability platforms.
+            Experienced in distributed systems, event-driven microservices,
+            complex business workflows, third-party integrations and
+            end-to-end software delivery, from development to production support.
+        </p>
+    </section>
 
-<h4>Languages & Tools & Soft Skills</h4>
-<pre>
-English (Professional working proficiency), Turkish (Native), Jira, Confluence, 
-Postman, OpenAPI, Ownership, Clear Communication, Analytical Thinking, Independent Research
-</pre>
+    <section>
+        <h2>Experience</h2>
 
+        <article class="experience">
+            <h3>Backend Developer | Atlastek (DIAS Group)</h3>
 
-<h3>WORK EXPERIENCE</h3>
+            <p class="date">
+                October 2024 – December 2026 | İzmir, Türkiye (Hybrid)
+            </p>
 
-<h4>Backend Developer – Atlastek (DIAS Group) <br>
-    October 2024 – Present | İzmir, Turkiye (Hybrid)</h4>
-<pre>
-End-to-end serialization & traceability platform, enabling secure tracking of 
-serialized labels from production to delivery and field verification. 
-https://atlastek.com
+            <ul>
+                <li>
+                    Developed modular REST APIs and backend services using
+                    ASP.NET Core and PostgreSQL for a national-scale product
+                    traceability platform, supporting order management,
+                    production planning, batch operations, shipments
+                    and field verification.
+                </li>
 
-Developed modular REST APIs and core backend modules using ASP.NET Core & PostgreSQL, 
-covering order management, production planning, batch processing, shipment flows and 
-field verification with full lifecycle traceability.
+                <li>
+                    Built background job pipelines and long-running
+                    data-processing workflows with MinIO object storage
+                    to handle high-volume certificates, production outputs
+                    and audit documents.
+                </li>
 
-Built background job pipelines and long-running data-processing flows, integrating 
-MinIO object storage to reliably handle high-volume documents (certificates, 
-production outputs, audit files).
+                <li>
+                    Implemented OTP-based verification and centralized secrets
+                    management using HashiCorp Vault; contributed to GitLab
+                    CI/CD processes across DEV, QA and UAT environments.
+                </li>
+            </ul>
+        </article>
 
-Improved platform security and operational reliability by implementing centralized 
-secret management with HashiCorp Vault and contributing to GitLab CI/CD pipelines 
-across QA and production environments.
-</pre>
+        <article class="experience">
+            <h3>Software Developer | Akıllı Ticaret</h3>
 
-<h4>Software Developer - Akilli Ticaret <br>
-    December 2022 – August 2024 | Izmir, Turkiye (Hybrid)</h4>
-<pre>
-SaaS e-commerce solutions for B2C/B2B merchants, marketplaces, logistics, payments 
-and omnichannel operations. https://akilliticaret.com
+            <p class="date">
+                December 2022 – August 2024 | İzmir, Türkiye (Hybrid)
+            </p>
 
-Designed and developed microservices in ASP.NET Core, PostgreSQL, Redis, Elasticsearch 
-and MongoDB, applying DDD, CQRS, Outbox and event-driven communication using Kafka & gRPC 
-for platform-wide scalability.
+            <ul>
+                <li>
+                    Developed event-driven microservices for a B2B/B2C
+                    SaaS e-commerce platform using ASP.NET Core,
+                    PostgreSQL, Redis, Elasticsearch and MongoDB,
+                    applying DDD, CQRS and the Outbox pattern with
+                    Kafka messaging and gRPC communication.
+                </li>
 
-Built and maintained Listing, Inventory, Warehouse, Identity & Auth and Channel services, 
-enabling merchants to manage products, stock, user access and channel configurations 
-across marketplaces.
+                <li>
+                    Built and maintained Listing, Inventory, Warehouse,
+                    Identity &amp; Authentication and Channel services,
+                    supporting product management, stock control,
+                    user access and marketplace configuration.
+                </li>
 
-Improved marketplace integration workflows (Trendyol, Hepsiburada, N11, Ciceksepeti) 
-listing sync, stock & price updates and channel-specific product mapping.
-</pre>
+                <li>
+                    Improved integrations with four marketplaces
+                    (Trendyol, Hepsiburada, N11 and ÇiçekSepeti),
+                    including listing synchronization, stock and price
+                    updates, and channel-specific product mapping.
+                </li>
+            </ul>
+        </article>
+    </section>
 
-<h3>EDUCATION</h3>
+    <section class="skills">
+        <h2>Technical Skills</h2>
 
-<h4>Ege University – Computer Programming (2019 – 2021) | Izmir, Turkiye</h4>
-<pre>
-Algorithms, data structures, SQL, OOP, system design fundamentals, 
-software development practices.
-</pre>
+        <p>
+            <strong>Backend &amp; APIs:</strong>
+            C#, .NET 5–11, .NET Framework, ASP.NET Core, EF Core,
+            LINQ, REST APIs, background services, gRPC
+        </p>
 
-<h3>ACTIVITIES & INTERESTS</h3>
-<pre>
-Motorcycling & Touring, Tech Gadgets, Hardware & Networks, Self-Development
-</pre>
+        <p>
+            <strong>Data &amp; Messaging:</strong>
+            PostgreSQL, SQL Server, Redis, Elasticsearch, MongoDB,
+            S3-compatible storage, Kafka, RabbitMQ, Debezium
+        </p>
+
+        <p>
+            <strong>Architecture:</strong>
+            Microservices, modular monolith, Domain-Driven Design,
+            CQRS, event-driven architecture, Outbox/Inbox,
+            Vertical Slice, Clean Architecture
+        </p>
+
+        <p>
+            <strong>Security:</strong>
+            OAuth 2.0, OpenID Connect, JWT, Keycloak, OTP, Vault
+        </p>
+
+        <p>
+            <strong>DevOps &amp; Observability:</strong>
+            Docker, Linux, Nginx, GitLab CI/CD, GitHub Actions,
+            OpenTelemetry, Graylog, SonarQube, AppArch,
+            AWS (S3, IAM, Lambda, EC2, API Gateway)
+        </p>
+
+        <p>
+            <strong>Additional Technologies:</strong>
+            JavaScript, TypeScript, React, Next.js, Git,
+            Postman, Jira, Confluence
+        </p>
+    </section>
+
+    <section class="skills">
+        <h2>AI &amp; LLM</h2>
+
+        <p>
+            <strong>AI-Assisted Development:</strong>
+            Code generation, code review, debugging, refactoring,
+            technical analysis and documentation using Claude Code,
+            OpenAI Codex and local LLMs via Ollama.
+        </p>
+
+        <p>
+            <strong>LLM Technologies:</strong>
+            LLM APIs, prompt engineering, context engineering,
+            structured outputs, function/tool calling, embeddings,
+            semantic search, vector databases,
+            Retrieval-Augmented Generation (RAG), agentic workflows,
+            Model Context Protocol (MCP), prompt versioning,
+            AI observability, token/cost optimization and guardrails.
+        </p>
+    </section>
+
+    <section>
+        <h2>Education &amp; Languages</h2>
+
+        <p>
+            <strong>Ege University:</strong>
+            Computer Programming | 2019–2021 | İzmir, Türkiye
+        </p>
+
+        <p>
+            <strong>Languages:</strong>
+            Turkish (Native), English (Professional working proficiency)
+        </p>
+
+        <p class="availability">
+            Open to domestic and international relocation,
+            with employer-sponsored work authorization where required.
+        </p>
+    </section>
+
+</main>
 
 </body>
-
-<script>
-    setInterval(function () {
-        const t = performance.now();
-        debugger;
-        if (performance.now() - t > 30) {
-            document.documentElement.innerHTML =
-                    "<pre style='font-family:monospace; font-size:18px; text-align:center; margin-top:20%;'>nothing interesting to see here.</pre>";
-        }
-    }, 200);
-</script>
-
-
 </html>
